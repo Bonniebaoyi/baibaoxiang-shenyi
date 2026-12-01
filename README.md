@@ -4,4 +4,4 @@
 
 供已有链接的人阅读十二集定稿剧本和即梦提示词。页面带 `noindex`，不做搜索推广。
 
-浏览：https://bonniebaoyi.github.io/baibaoxiang-shenyi/
+发布源是 `main` 分支的 `/docs`。浏览地址：https://bonniebaoyi.github.io/baibaoxiang-shenyi/
