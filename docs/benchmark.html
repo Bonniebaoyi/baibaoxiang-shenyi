@@ -11,17 +11,14 @@
 <link rel="stylesheet" href="css/site.css">
 <style>
 .bench-wrap { overflow-x: auto; }
-.bench { width: 100%; min-width: 40rem; border-collapse: collapse; font-size: 0.92rem; line-height: 1.5; }
+.bench { width: 100%; min-width: 36rem; border-collapse: collapse; font-size: 0.92rem; line-height: 1.55; }
 .bench th, .bench td { border-bottom: 1px solid var(--line); padding: 8px 12px 8px 0; vertical-align: top; text-align: left; }
 .bench th { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--ink-soft); white-space: nowrap; }
-.doc-card h3 { scroll-margin-top: calc(var(--header-h) + 18px); }
 @media (max-width: 720px) {
   .site-header { flex-wrap: wrap; align-items: center; padding-top: 8px; padding-bottom: 6px; }
   .nav { flex: 1 0 100%; }
-  h2, .doc-card h3 { scroll-margin-top: 120px; }
+  h2 { scroll-margin-top: 120px; }
 }
-.doc-card ol { margin: 8px 0 0; padding-left: 1.25em; }
-.doc-card li + li { margin-top: 6px; }
 </style>
 </head>
 <body>
@@ -36,305 +33,143 @@
 <div class="wrap narrow">
 <p class="eyebrow">写法笔记 · 2026-12-01</p>
 <h1>对标学习</h1>
-<p class="lede">本项目是 12 集、9:16 的古装医疗轻喜剧。出图和出片交给即梦。</p>
-<p>对标只学写法。来源若是 16:9、3:4，或用了别的平台，不改本项目的集数、画幅和平台。</p>
-<p>下面只写实际看到的结构和步骤。看不到的写明原因。不编造提示词，也不把被裁切的句子补全。</p>
-<p>更长的操作记录在 <a href="recipe.html">制作配方</a>。本页不是制作总览，也不是 12 集定稿。</p>
+<p class="lede">本项目是 12 集、9:16 的古装医疗轻喜剧，出图出片交给即梦。</p>
+<p>别的画幅或平台只学写法。</p>
 <nav class="toc" aria-label="本页目录">
 <p class="toc-title">本页目录</p>
 <ol>
-<li><a href="#apply">可先用在本项目</a></li>
-<li><a href="#sources">来源总表</a></li>
-<li><a href="#jimeng-studio">即梦短剧工作室</a></li>
-<li><a href="#jimeng-process">即梦「查看创作过程」</a></li>
-<li><a href="#mingmo">明末穿越教程</a></li>
-<li><a href="#romance">古装言情喜剧</a></li>
-<li><a href="#pei">《佩》</a></li>
-<li><a href="#cage">《笼中雀》</a></li>
-<li><a href="#sop">日产 SOP</a></li>
-<li><a href="#scene">场景一致性</a></li>
-<li><a href="#unseen">看不到提示词</a></li>
+<li><a href="#sources">对标总表</a></li>
+<li><a href="#apply">对本项目可先落地</a></li>
 </ol>
 </nav>
 
-<section class="section" id="apply">
-<h2>可先用在本项目</h2>
-<ul class="plain-list">
-<li>第一条指令写死：12 集、9:16、古装医疗轻喜剧。</li>
-<li>角色用合图或三视图锁定。参考图只用于五官和服装，不把灰背景、多格图当成品。</li>
-<li>重场按「绑图 → 氛围 → 按秒分镜 → 连续性限制」写。</li>
-<li>诊室误会和轻喜剧对白，可用「幕标题 + 短动作 + 口语对白」。</li>
-<li>限制写别换脸、别走错位置、药品无品牌、不要字幕和水印。不堆「模糊、低质量」一类词。</li>
-<li>即梦选 9:16。风格可试「古偶柔光滤镜风」或「精品古装偶像剧」。</li>
-<li>一条视频做 12–30 秒。先样片，再正片。不要一次生成 12 集。</li>
-</ul>
-</section>
-
 <section class="section" id="sources">
-<h2>来源总表</h2>
-<p>链接都是已核对过的公开地址。飞书全文可能要权限；打不开就不要补写。</p>
+<h2>对标总表</h2>
 <div class="bench-wrap">
 <table class="bench">
-<caption class="sr-only">对标来源：链接、画幅或平台、能否看到提示词、一句收获</caption>
+<caption class="sr-only">剧名或来源、平台、可以从中学到什么</caption>
 <thead>
-<tr><th>来源</th><th>画幅 / 平台</th><th>提示词</th><th>一句</th></tr>
+<tr><th>剧名或来源</th><th>平台</th><th>可以从中学到什么</th></tr>
 </thead>
 <tbody>
 <tr>
-<td><a href="https://haowenji.com/articles/x-2120496486387511296" rel="noreferrer noopener" target="_blank">明末穿越教程</a></td>
-<td>9:16 · LibTV</td>
-<td>能，有指令和模板</td>
-<td>先锁集数和画幅，再合图 + 三视图</td>
+<td><a href="https://haowenji.com/articles/x-2120496486387511296" rel="noreferrer noopener" target="_blank">明末穿越竖屏短剧教程</a></td>
+<td>文章教程（讲 LibTV）</td>
+<td>先锁集数和画幅，再合图 + 三视图。规格接近本剧，是 9:16，题材不要照搬。</td>
 </tr>
 <tr>
-<td><a href="https://www.woshipm.com/ai/6470479.html" rel="noreferrer noopener" target="_blank">古装言情喜剧</a></td>
-<td>16:9 · LibTV</td>
-<td>只有被裁切的片段</td>
-<td>锁参考图，先出样片再改镜</td>
+<td><a href="https://www.woshipm.com/ai/6470479.html" rel="noreferrer noopener" target="_blank">用 LibTV 做古装言情喜剧</a></td>
+<td>文章教程（讲 LibTV）</td>
+<td>锁参考图，先出样片再改镜。成片是 16:9，不要照搬画幅。</td>
 </tr>
 <tr>
-<td><a href="https://www.liblib.tv/creation/process?id=3141ca2d91524fd0953e2c8f392d5b47" rel="noreferrer noopener" target="_blank">《佩》</a></td>
-<td>16:9 · Seedance 2.5</td>
-<td><a href="https://ixqye9ulc13.feishu.cn/wiki/K87owLjmJi7jjAkS0BHcdDhZnHb" rel="noreferrer noopener" target="_blank">能，全文</a></td>
-<td>四段式分镜；负面词用来锁连续性</td>
+<td><a href="https://www.liblib.tv/creation/process?id=3141ca2d91524fd0953e2c8f392d5b47" rel="noreferrer noopener" target="_blank">《佩》实验性古风短片</a></td>
+<td>LibTV</td>
+<td>分镜写成四段，用限制把动作锁住。能看到完整提示词，成片是 16:9。</td>
 </tr>
 <tr>
 <td><a href="https://www.liblib.tv/creation/process?id=195bccc5e32f4db593f61e39144b7733" rel="noreferrer noopener" target="_blank">《笼中雀》</a></td>
-<td>9:16 · Kling / Seedance 2.0</td>
-<td><a href="https://ixqye9ulc13.feishu.cn/wiki/It1dwsbHHi0XhakfiDicp9UlnOb" rel="noreferrer noopener" target="_blank">能，全文</a></td>
-<td>画幅已是 9:16；单镜和多镜两套都完整</td>
+<td>LibTV</td>
+<td>已经是 9:16，单镜头和多镜头两套都完整。</td>
 </tr>
 <tr>
-<td><a href="https://www.liblib.tv/creation/process?id=427247fd4f2e43aabedd5bfc28474dcc" rel="noreferrer noopener" target="_blank">日产 SOP</a></td>
-<td>3:4 · Seedance 2.0</td>
-<td><a href="https://ixqye9ulc13.feishu.cn/wiki/WcSwwrWjRiGp0Xk3omTccsP0nuc" rel="noreferrer noopener" target="_blank">能，全文</a></td>
-<td>一条镜头一条短视频，用 @角色(图片) 绑定</td>
+<td><a href="https://www.liblib.tv/creation/process?id=427247fd4f2e43aabedd5bfc28474dcc" rel="noreferrer noopener" target="_blank">3 人日产 10 集 SOP</a>（示例集《逼疯》）</td>
+<td>LibTV</td>
+<td>一条镜头做成一条短视频，用角色图绑定人物。成片是 3:4，不要照搬画幅和日产节奏。</td>
 </tr>
 <tr>
-<td><a href="https://www.liblib.tv/creation/process?id=5e547dee2ffa4f858cd83122291935bb" rel="noreferrer noopener" target="_blank">场景一致性</a></td>
-<td>16:9 · 方法演示</td>
-<td>能看到已打开节点</td>
-<td>场景只作参考、不作首帧；换装锁五官</td>
+<td><a href="https://www.liblib.tv/creation/process?id=5e547dee2ffa4f858cd83122291935bb" rel="noreferrer noopener" target="_blank">保持场景一致性的 5 种方法</a></td>
+<td>LibTV</td>
+<td>场景图只作参考，换装时锁住五官。</td>
 </tr>
 <tr>
-<td><a href="https://jimeng.jianying.com/ai-tool/novel" rel="noreferrer noopener" target="_blank">即梦工作台</a></td>
-<td>可选 9:16</td>
-<td>只有官方输入框示例</td>
-<td>本项目出图出片平台；12 集要写进提示词</td>
+<td><a href="https://jimeng.jianying.com/ai-tool/novel" rel="noreferrer noopener" target="_blank">即梦短剧工作室</a></td>
+<td>即梦</td>
+<td>这是本项目的出图出片平台，比例可选 9:16；默认没有 12 集，要写进提示词。</td>
 </tr>
 <tr>
-<td><a href="#jimeng-process">即梦「查看创作过程」</a></td>
-<td>持械入宋为 9:16</td>
-<td><a href="https://ixqye9ulc13.feishu.cn/wiki/BZ4mwJUC2iV0Ihk8b6VcWXlYnYb" rel="noreferrer noopener" target="_blank">部分能，全文</a></td>
-<td><code>Seedance 2.5</code> + 9:16 + 720p 可行</td>
+<td>《持械入宋》</td>
+<td>即梦</td>
+<td>Seedance 2.5 + 9:16 + 720p 可以做成片；提示词先锁全局，再按秒分镜。</td>
 </tr>
 <tr>
-<td><a href="https://app.tapnow.ai/home/taptv/6/585a78d2-3fde-4bdc-97d6-856ec158e40f" rel="noreferrer noopener" target="_blank">TapNow 三部</a></td>
-<td>不一</td>
-<td>不能，Recipe 未公开</td>
-<td>只能看题材，不能当配方</td>
+<td>《丑狐》第五集</td>
+<td>即梦</td>
+<td>可学「风格 + 场景 + 人物 + 分镜」短模板，比例要改成 9:16，不要照搬它的 16:9。</td>
 </tr>
 <tr>
-<td><a href="https://www.liblib.tv/detail/24fa7dd10d6645608de67b83b97ab28c2" rel="noreferrer noopener" target="_blank">24fa7dd1</a></td>
-<td>未知</td>
-<td>不能，数据不存在</td>
-<td>不是登录墙，不要编造</td>
+<td>《大帅：能打外星人》</td>
+<td>即梦</td>
+<td>可学配音指令，以及有台词张嘴、无台词闭嘴。成片是 16:9，不要照搬画幅。</td>
 </tr>
 <tr>
-<td><a href="https://v.douyin.com/XUVUnXcmU-k/" rel="noreferrer noopener" target="_blank">抖音短链</a></td>
-<td>竖屏短内容</td>
-<td>不能</td>
-<td>不是短剧工作流</td>
+<td>《末法外传：欧洲驱魔录》</td>
+<td>即梦</td>
+<td>幕标题 + 短动作 + 口语对白，适合诊室误会。不要照搬它的 21:9 和 draft 样片流。</td>
+</tr>
+<tr>
+<td>重生螳螂</td>
+<td>即梦</td>
+<td>可学白底多视图设定稿。不要写成 3D 昆虫风，古装要改成真人三视图。</td>
+</tr>
+<tr>
+<td>《烬海棠》</td>
+<td>即梦</td>
+<td>打开后是科幻机甲，未点开单节点全文，先不当配方。</td>
+</tr>
+<tr>
+<td>美人心计之西施</td>
+<td>即梦</td>
+<td>卡片上没有「查看创作过程」，没看到提示词。</td>
+</tr>
+<tr>
+<td><a href="https://app.tapnow.ai/home/taptv/6/585a78d2-3fde-4bdc-97d6-856ec158e40f" rel="noreferrer noopener" target="_blank">《三水神医》</a></td>
+<td>TapNow</td>
+<td>题材接近，但 Recipe 未公开，只能看画面，不能当配方。</td>
+</tr>
+<tr>
+<td><a href="https://app.tapnow.ai/home/taptv/6/2ca33338-0564-4076-9349-a733551ce319" rel="noreferrer noopener" target="_blank">《神医安道全》</a></td>
+<td>TapNow</td>
+<td>题材接近，但 Recipe 未公开，只能看画面，不能当配方。</td>
+</tr>
+<tr>
+<td><a href="https://app.tapnow.ai/home/taptv/6/d6e4943f-13e1-4a55-bed1-640a172cb0c2" rel="noreferrer noopener" target="_blank">《古装穿越喜剧》</a></td>
+<td>TapNow</td>
+<td>可看古装穿越题材和画面，Recipe 未公开，不能当配方。</td>
+</tr>
+<tr>
+<td><a href="https://www.liblib.tv/detail/24fa7dd10d6645608de67b83b97ab28c2" rel="noreferrer noopener" target="_blank">LibTV 失效条目（标题未见）</a></td>
+<td>LibTV</td>
+<td>页面显示数据不存在，没有剧名和提示词，不要编造。</td>
+</tr>
+<tr>
+<td><a href="https://v.douyin.com/XUVUnXcmU-k/" rel="noreferrer noopener" target="_blank">抖音竖屏短内容（作品名未见）</a></td>
+<td>抖音</td>
+<td>不是短剧制作教程。登录框挡住画面，没看到作品名，不要编造。</td>
 </tr>
 </tbody>
 </table>
 </div>
 </section>
 
-<section class="section" id="notes">
-<h2>逐条笔记</h2>
-<p class="asof">每条是一句结论、几步，以及至多一段实际看到的结构。</p>
-
-<article class="doc-card">
-<h3 id="jimeng-studio">即梦短剧工作室</h3>
-<p>本项目的出图出片平台。默认集数是 10，刻度上没有 12，所以 12 集要写进提示词。</p>
-<p><a href="https://jimeng.jianying.com/ai-tool/novel" rel="noreferrer noopener" target="_blank">短剧工作室</a></p>
-<ol>
-<li>四个页签：上传剧本、剧本创作、转绘、电商短剧。另有短剧画布。</li>
-<li>比例可选 21:9、16:9、4:3、1:1、3:4、9:16。</li>
-<li>默认模型 <code>DreamScript</code>，默认集数 10。刻度是 1 / 5 / 10 / 30…，没有 12。</li>
-<li>风格可试：古偶柔光滤镜风、精品古装偶像剧。选题库没有单独的「古装医疗」。</li>
-</ol>
-<p class="note">工作台里只能看到官方输入框示例，不是成片级节点提示词。示例正文没有留在笔记里，这里不补。</p>
-</article>
-
-<article class="doc-card">
-<h3 id="jimeng-process">即梦「查看创作过程」</h3>
-<p>持械入宋用过 <code>seedance_2.5</code>、9:16、720p，说明这条竖屏参数走得通。</p>
-<p>完整提示词在 <a href="https://ixqye9ulc13.feishu.cn/wiki/BZ4mwJUC2iV0Ihk8b6VcWXlYnYb" rel="noreferrer noopener" target="_blank">子文档</a>。这份笔记没有单独的作品链接。</p>
-<ol>
-<li>已打开并看到提示词：持械入宋、丑狐第五集、大帅两条视频、末法两条样片、重生螳螂两张设定图。</li>
-<li>美人心计之西施：卡片上没有该按钮，进不去。</li>
-<li>烬海棠：打开后是科幻机甲，未点开单节点全文。</li>
-<li>重生螳螂的视频提示词为空，不能据此判断视频模型。</li>
-<li>持械入宋是全能参考、24 秒 12 镜。画布按「片段集合 / 季集 / 重拍轮次 / 弃用或已确认」管理版本。</li>
-</ol>
-<div class="copy-block">
-<div class="copy-bar"><span>持械入宋的结构，不是攻城正文</span><button type="button" class="copy-btn">复制</button></div>
-<pre>一、场景描述（地点、时长、镜头数、比例、风格、衔接与禁止项）
-二、空间关系与通用提示词（再锁比例、方位、对白白名单）
-三、按秒分镜（每镜景别、机位、运镜；每镜不超过 3 秒）</pre>
-</div>
-<p class="note">丑狐是「风格 + 场景参考 + 人物基础形象 + 连续分镜 + 禁止字幕/配乐」，比例须改成 9:16。末法是「幕标题 + 短动作 + 口语对白」，适合诊室误会；不要照搬它的 21:9 和 draft。</p>
-</article>
-
-<article class="doc-card">
-<h3 id="mingmo">明末穿越教程</h3>
-<p>规格最接近：约 60 集、每集约 2 分钟、9:16。先锁集数和画幅，再合图和三视图。题材是军事穿越，平台是 LibTV，不要照搬。</p>
-<p><a href="https://haowenji.com/articles/x-2120496486387511296" rel="noreferrer noopener" target="_blank">原文</a></p>
-<ol>
-<li>原创编剧：先完善时代、人物、矛盾，确认后再写分集。</li>
-<li>角色：脸模加服饰合图，再出三视图；也可用造型室锁脸和音色。</li>
-<li>分镜：先 Seedance 2.5 样片，再出正片；局部用片段重拍。</li>
-<li>最后外剪，加音乐、环境音和字幕。</li>
-</ol>
-<p class="note">可见 4 段原文：剧本指令、合图、三视图、视频结构模板。没有已填满的分镜实例。模板末尾是连续性限制，不是通用质量负面词。</p>
-<div class="copy-block">
-<div class="copy-bar"><span>视频模板骨架，空位未填</span><button type="button" class="copy-btn">复制</button></div>
-<pre>画面比例 / 视觉风格 / 时长
-参考绑定（角色、场景、上一段尾帧）
-开场画面 → 空间关系 → 分镜（镜头｜秒｜景别｜运镜｜对白｜音效）
-结尾画面
-画面与声音限制</pre>
-</div>
-</article>
-
-<article class="doc-card">
-<h3 id="romance">古装言情喜剧</h3>
-<p>类型最接近古装言情加喜剧，但可见成片是 16:9。值得学的是锁参考图，先出样片再改镜。</p>
-<p><a href="https://www.woshipm.com/ai/6470479.html" rel="noreferrer noopener" target="_blank">原文</a></p>
-<ol>
-<li>五项能力：爆款预测写多集、角色造型室、导演改镜、3D-BOX 预演、创意片头。</li>
-<li>做法：锁参考图，先出 480p 样片，复杂场面先做 3D 预演。</li>
-</ol>
-<p class="note">正文没有完整提示词。截图里有参考绑定，还有一条被裁切的运镜提示语。裁掉的部分没有补，这里不贴半句。</p>
-</article>
-
-<article class="doc-card">
-<h3 id="pei">《佩》</h3>
-<p>四段式分镜。文末的负面词用来锁连续性，不是「模糊、低质量」。成片是 16:9，主模型 Seedance 2.5，可见记录未用即梦。</p>
-<p><a href="https://www.liblib.tv/creation/process?id=3141ca2d91524fd0953e2c8f392d5b47" rel="noreferrer noopener" target="_blank">流程页</a> · <a href="https://ixqye9ulc13.feishu.cn/wiki/K87owLjmJi7jjAkS0BHcdDhZnHb" rel="noreferrer noopener" target="_blank">提示词全文</a></p>
-<ol>
-<li>资产（人物拼图、场景）→ 分段分镜 → Seedance 2.5 出视频。</li>
-<li>生图和可灵图生视频基本没有负面栏。</li>
-<li>Seedance 文末写的是别摘盖头、别走错位置、不要字幕水印。</li>
-</ol>
-<div class="copy-block">
-<div class="copy-bar"><span>四段结构</span><button type="button" class="copy-btn">复制</button></div>
-<pre>【故事前提】绑定哪张人物 / 场景图
-【氛围质感与视觉风格】
-【分镜剧情】按秒写景别、动作、对白
-【负面提示词】锁连续性</pre>
-</div>
-</article>
-
-<article class="doc-card">
-<h3 id="cage">《笼中雀》</h3>
-<p>古装竖屏，成片统一 9:16，和本项目一致。单镜和多镜两套都完整。不要照搬甜宠宫廷桥段和 LibTV 的模型。出图出片仍交给即梦。</p>
-<p><a href="https://www.liblib.tv/creation/process?id=195bccc5e32f4db593f61e39144b7733" rel="noreferrer noopener" target="_blank">流程页</a> · <a href="https://ixqye9ulc13.feishu.cn/wiki/It1dwsbHHi0XhakfiDicp9UlnOb" rel="noreferrer noopener" target="_blank">提示词全文</a></p>
-<ol>
-<li>剧本和分镜表 → 角色白底四视图 → 九宫格分镜图（再高清化）→ Kling 出 3–6 秒单镜，或 Seedance 把 4–6 镜写进一条 12–15 秒视频。</li>
-<li>多镜仍是这四段，中间改成「共 5 个镜头，总时长 15 秒」。</li>
-<li>宫格生图只写「单独生成【第X行第Y列】的分镜图像」。</li>
-<li>禁止项也可写进正向提示词。原文举例是「禁止生成老奶奶」。</li>
-</ol>
-<div class="copy-block">
-<div class="copy-bar"><span>单镜结构。多镜只改镜头数和总时长</span><button type="button" class="copy-btn">复制</button></div>
-<pre>【风格】【基调】【一致性锁定】
-景别 + 秒数
-【负面排除】不生成可读文字、BGM、额外台词、进出门口、新增人物</pre>
-</div>
-</article>
-
-<article class="doc-card">
-<h3 id="sop">日产 SOP</h3>
-<p>一条镜头一条短视频，用 <code>@角色(图片)</code> 绑定。成片是 3:4，不是 9:16。不要照搬日产节奏或仙侠系统设定。</p>
-<p><a href="https://www.liblib.tv/creation/process?id=427247fd4f2e43aabedd5bfc28474dcc" rel="noreferrer noopener" target="_blank">流程页</a> · <a href="https://ixqye9ulc13.feishu.cn/wiki/WcSwwrWjRiGp0Xk3omTccsP0nuc" rel="noreferrer noopener" target="_blank">提示词全文</a></p>
-<ol>
-<li>画布上的流程节点是：确认镜头 → 准备资产 → 合成提示词。只读模式下点开这三步，没有再展开额外提示词。</li>
-<li>视频全是 Seedance 2.0 VIP，几乎没有独立负面栏，约束写在正向描述里。</li>
-<li>多张生图节点只有系统占位句，未见自定义生图提示词，不编造。</li>
-<li>剧本人物名和资产绑定名不完全一致。这是页面原文，不是笔误后的改写。</li>
-</ol>
-<div class="copy-block">
-<div class="copy-bar"><span>两种里的一种。另一种不在本页并排贴出</span><button type="button" class="copy-btn">复制</button></div>
-<pre>起始状态 → 动作过程 → 结束状态 → 对白 / 音效
-[视觉风格：……]</pre>
-</div>
-<p class="note">另见过一套以镜头号和 10 秒开头的短模板：括号里写空间、姿态、情绪，再写景别、光影、音效、对白和运动。本页不并排贴出。</p>
-</article>
-
-<article class="doc-card">
-<h3 id="scene">场景一致性</h3>
-<p>场景图只作参考、不直接当首帧；换装时锁五官。这是方法演示，不是古装成片，画幅以 16:9 为主。</p>
-<p><a href="https://www.liblib.tv/creation/process?id=5e547dee2ffa4f858cd83122291935bb" rel="noreferrer noopener" target="_blank">流程页</a></p>
-<p class="note">下面五个名字是归纳，不是页面上的现成小标题。</p>
-<ol>
-<li>720° 全景再裁四方截图，锁空间底板。该全景节点除模式名外，未见更长自定义提示词。</li>
-<li>一张参考环境扩成多角度场景概念表，写死主光、地平线、道具位置。</li>
-<li>场景图写明「只作参考、不直接用作首帧」，再绑人物出多镜头。</li>
-<li>首尾帧或图生视频做 360° 环绕，15 秒回到原点。</li>
-<li>先出四视图设定图。换装时锁五官和姿态，只换衣服。</li>
-</ol>
-<p class="note">已打开的视频几乎没有独立负面栏。分组 6 双击后未见提示词编辑器，所以这里没有提示词示例。</p>
-</article>
+<section class="section" id="apply">
+<h2>对本项目可先落地</h2>
+<ul class="plain-list">
+<li>第一条指令写死：12 集、9:16、古装医疗轻喜剧。</li>
+<li>角色用合图 / 三视图锁定；参考图只用于五官与服装，不拿灰背景和多格图当成品。</li>
+<li>重场按「绑图 → 氛围 → 按秒分镜 → 把动作锁住」写。</li>
+<li>诊室误会、轻喜剧对白，可用「幕标题 + 短动作 + 口语对白」。</li>
+<li>限制写别换脸、别走错位置、药品无品牌、不要字幕水印，不堆「模糊、低质量」一类词。</li>
+<li>即梦选 9:16；风格可试「古偶柔光滤镜风」或「精品古装偶像剧」。</li>
+<li>一条视频做 12–30 秒。先样片，再正片。不要一次生成 12 集。</li>
+</ul>
 </section>
-
-<section class="section" id="unseen">
-<h2>看不到提示词</h2>
-<p>这三条都没有可抄的提示词。原因不同，不要当成登录问题混在一起，也不要补写。</p>
-
-<article class="doc-card">
-<h3>TapNow 三部</h3>
-<p>Recipe 没有公开。只能看题材和画幅，不能当配方。</p>
-<ol>
-<li><a href="https://app.tapnow.ai/home/taptv/6/585a78d2-3fde-4bdc-97d6-856ec158e40f" rel="noreferrer noopener" target="_blank">三水神医</a></li>
-<li><a href="https://app.tapnow.ai/home/taptv/6/2ca33338-0564-4076-9349-a733551ce319" rel="noreferrer noopener" target="_blank">神医安道全</a></li>
-<li><a href="https://app.tapnow.ai/home/taptv/6/d6e4943f-13e1-4a55-bed1-640a172cb0c2" rel="noreferrer noopener" target="_blank">古装穿越喜剧</a></li>
-</ol>
-<p class="note">三部打开 Get Recipe 后都是 <code>No public materials yet.</code></p>
-</article>
-
-<article class="doc-card">
-<h3>24fa7dd1</h3>
-<p>不是登录墙。详情页写的是数据不存在，标题、作者和提示词都没出现，不要编造。</p>
-<p><a href="https://www.liblib.tv/detail/24fa7dd10d6645608de67b83b97ab28c2" rel="noreferrer noopener" target="_blank">详情页</a></p>
-<ol>
-<li>流程页报「加载失败，请重试」。</li>
-<li>详情页报「数据不存在」。</li>
-<li>画幅未知。没有留下标题、作者或提示词。</li>
-</ol>
-</article>
-
-<article class="doc-card">
-<h3>抖音短链</h3>
-<p>不是短剧工作流教程。打开后是竖屏娱乐短内容，登录框挡住画面。</p>
-<p><a href="https://v.douyin.com/XUVUnXcmU-k/" rel="noreferrer noopener" target="_blank">短链</a></p>
-<ol>
-<li>页面是竖屏短内容，不是分步教程。</li>
-<li>登录框挡住画面，看不到被挡住的部分。</li>
-<li>可见文案里没有模型、节点或提示词。</li>
-</ol>
-</article>
-</section>
-
-<p class="asof">全文仍在上表的飞书子文档里。本页只留结构和短范例。</p>
 </div>
 
 </main>
 <footer class="site-footer">
 <nav aria-label="页脚"><a href="index.html">首页</a><a href="script.html">剧本</a><a href="assets.html">提示词</a><a href="recipe.html">配方</a><a href="status.html">进度</a><a href="medical.html">医学背景</a><a href="https://github.com/Bonniebaoyi/baibaoxiang-shenyi">仓库</a></nav>
-<p>最近更新：2026-12-01 16:53（Asia/Shanghai）</p>
+<p>最近更新：2026-12-01 16:55（Asia/Shanghai）</p>
 <p>本站供已有链接的人阅读定稿剧本、即梦提示词、制作配方和医学背景。已设置 noindex，不做搜索推广。</p>
 <p>剧中医学表述属于短剧情节，不是疗效承诺，也不是用药说明书。请在医师指导下用药。</p>
 </footer>
